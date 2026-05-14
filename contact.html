@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Get Help — BrainPath</title>
+  <meta name="description" content="Get in touch with BrainPath. Send us a message, find crisis resources, or get answers to common questions about brain injury support.">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")||"light");</script>
+</head>
+<body>
+
+  <div class="crisis-banner">
+    <strong>Crisis Line:</strong> If you or someone is in danger, call <a href="tel:911">911</a> &nbsp;|&nbsp;
+    National Brain Injury Helpline: <a href="tel:18004446443">1-800-444-6443</a>
+  </div>
+
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-brand">
+        <span class="brand-icon">&#129504;</span>
+        Brain<span><span>Path</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Brain Injury</a>
+        <a href="resources.html">Resources</a>
+        <a href="community.html">Community</a>
+        <a href="contact.html" class="nav-cta">Get Help</a>
+      </div>
+      <button class="theme-toggle" aria-label="Switch to dark mode">&#127769; <span class="toggle-label">Dark</span></button>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="container">
+      <h1>Get Help &amp; Contact Us</h1>
+      <p>Reach out with questions, share your story, or request resources. We're here to help — and we'll respond within 24 hours.</p>
+    </div>
+  </div>
+
+  <!-- Crisis Notice -->
+  <div style="background:#FEF0ED;border-left:5px solid var(--crisis);padding:1.25rem 1.5rem;margin:0;">
+    <div class="container">
+      <strong style="color:var(--crisis);">&#9888;&#65039; If you are in crisis right now:</strong>
+      Call <a href="tel:911" style="color:var(--crisis);font-weight:700;">911</a> for emergencies &nbsp;&bull;&nbsp;
+      Text or call <a href="tel:988" style="color:var(--crisis);font-weight:700;">988</a> for the Suicide &amp; Crisis Lifeline &nbsp;&bull;&nbsp;
+      Call <a href="tel:18004446443" style="color:var(--crisis);font-weight:700;">1-800-444-6443</a> for the BIAA Helpline
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <h2>How We Can Help</h2>
+          <div class="divider" style="margin:0.75rem 0 1.5rem;"></div>
+
+          <div class="contact-detail">
+            <span class="icon">&#128172;</span>
+            <div>
+              <h4>General Questions</h4>
+              <p>Ask us anything about brain injury, resources, navigating the system, or how BrainPath can help you or your loved one.</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <span class="icon">&#128196;</span>
+            <div>
+              <h4>Resource Requests</h4>
+              <p>Can't find the specific resource you need? Tell us what you're looking for and we'll do our best to point you in the right direction.</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <span class="icon">&#129309;</span>
+            <div>
+              <h4>Share Your Story</h4>
+              <p>Want to contribute your experience to our community page? Use the form and let us know — we'll follow up about the process.</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <span class="icon">&#128202;</span>
+            <div>
+              <h4>Partnerships &amp; Media</h4>
+              <p>If you're a healthcare provider, nonprofit, or journalist, we'd love to connect and collaborate.</p>
+            </div>
+          </div>
+
+          <div style="background:var(--primary-light);border-radius:var(--radius);padding:1.25rem;margin-top:2rem;">
+            <strong style="color:var(--primary-dark);">Response Time</strong><br>
+            <span style="font-size:0.9rem;color:var(--text-muted);">We aim to respond to all messages within 24 hours on weekdays. For urgent needs, please use the crisis hotlines above.</span>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-box">
+          <h3 style="margin-bottom:1.5rem;color:var(--primary-dark);">Send Us a Message</h3>
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Your first name" required>
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Your last name">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required>
+              <div class="form-note">We'll never share your email. See our privacy policy.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="role">Your Role</label>
+              <select id="role" name="role">
+                <option value="">Select your role...</option>
+                <option value="survivor">Brain Injury Survivor</option>
+                <option value="family">Family Member</option>
+                <option value="caregiver">Caregiver (professional or informal)</option>
+                <option value="provider">Healthcare Provider</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject">
+                <option value="">What can we help with?</option>
+                <option value="general">General Question</option>
+                <option value="resources">Resource Request</option>
+                <option value="story">Share My Story</option>
+                <option value="partnership">Partnership / Media</option>
+                <option value="feedback">Website Feedback</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" placeholder="Tell us what you need or what's on your mind. There are no wrong questions here." required></textarea>
+            </div>
+
+            <div class="form-group" style="display:flex;align-items:flex-start;gap:0.6rem;margin-bottom:1.5rem;">
+              <input type="checkbox" id="consent" name="consent" required style="width:auto;margin-top:3px;">
+              <label for="consent" style="font-weight:400;font-size:0.88rem;color:var(--text-muted);">I understand this is not an emergency service. For emergencies, I will call 911. For crisis support, I will call 988 or 1-800-444-6443.</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:0.9rem;">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Frequently Asked Questions</h2>
+        <div class="divider"></div>
+        <p>Answers to the questions we hear most often from survivors, families, and caregivers.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            How do I find a brain injury rehabilitation center near me?
+            <span class="arrow">&#8964;</span>
+          </button>
+          <div class="faq-answer">
+            CARF International (carf.org) maintains a searchable directory of accredited rehabilitation programs. Your local Brain Injury Association state affiliate can also provide referrals. Your neurologist or hospital discharge planner is another great starting point — they can recommend facilities based on your specific needs.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            What financial help is available after a brain injury?
+            <span class="arrow">&#8964;</span>
+          </button>
+          <div class="faq-answer">
+            Several options exist depending on your situation: Social Security Disability Insurance (SSDI) or Supplemental Security Income (SSI) if you can't work; Medicaid waiver programs for home and community-based services; VA disability compensation for veterans; and various nonprofit assistance programs. Visit our <a href="resources.html#financial">Resources page</a> for a full list. A social worker at your rehabilitation facility can also help you navigate benefits.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            How long does brain injury recovery take?
+            <span class="arrow">&#8964;</span>
+          </button>
+          <div class="faq-answer">
+            There is no single answer — recovery is highly individual and depends on the type, location, and severity of the injury. Most significant recovery occurs in the first 6–24 months, but the brain continues to adapt for years. Some people make a full recovery; others learn to live well with lasting changes. Neuroplasticity — the brain's ability to form new connections — means improvement is possible even years after injury. The key is continued engagement in rehabilitation, cognitive stimulation, and support.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            My loved one had a brain injury. How do I support them without burning out?
+            <span class="arrow">&#8964;</span>
+          </button>
+          <div class="faq-answer">
+            Caregiver burnout is extremely common and real. The most important thing is to accept that you cannot pour from an empty cup — your wellbeing matters too. Practical steps: reach out to your state's Brain Injury Association affiliate for caregiver support groups; look into respite care programs that give you scheduled breaks; connect with the Caregiver Action Network (1-855-227-3640); and consider speaking with a therapist who understands caregiver stress. You are allowed to grieve, to feel frustrated, and to ask for help.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Does BrainPath provide medical advice?
+            <span class="arrow">&#8964;</span>
+          </button>
+          <div class="faq-answer">
+            No. BrainPath is a support and information website — we do not provide medical advice, diagnosis, or treatment recommendations. All information on this site is for educational purposes only. Please work with qualified healthcare providers (neurologists, physiatrists, rehabilitation specialists) for medical decisions. If you are in a medical emergency, call 911 immediately.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Can I share my story on BrainPath?
+            <span class="arrow">&#8964;</span>
+          </button>
+          <div class="faq-answer">
+            Absolutely — we would be honored to hear from you. Use the contact form above and select "Share My Story" as the subject. We review all submissions carefully, will discuss details with you before publishing, and can change any identifying information you're uncomfortable with. Your story could be a lifeline for someone who needs to know they're not alone.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-name">&#129504; BrainPath</div>
+          <p>A compassionate support network for brain injury survivors, families, and caregivers.</p>
+        </div>
+        <div>
+          <h4>Navigate</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Brain Injury</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get Help</h4>
+          <ul class="footer-links">
+            <li><a href="resources.html">All Resources</a></li>
+            <li><a href="resources.html#hotlines">Crisis Hotlines</a></li>
+            <li><a href="resources.html#financial">Financial Aid</a></li>
+            <li><a href="resources.html#legal">Legal Help</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Emergency</h4>
+          <ul class="footer-links">
+            <li><a href="tel:911">Call 911</a></li>
+            <li><a href="tel:18004446443">BIAA Helpline</a></li>
+            <li><a href="tel:988">Crisis Line: 988</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="disclaimer">
+        <strong>Medical Disclaimer:</strong> BrainPath does not provide medical advice, diagnosis, or treatment. Content is for educational purposes only. Always consult a qualified healthcare provider. In an emergency, call 911.
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 BrainPath. All rights reserved.</span>
+        <span>Made with &#10084;&#65039; for survivors, families, and caregivers.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
